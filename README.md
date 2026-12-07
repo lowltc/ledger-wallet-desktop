@@ -3,6 +3,8 @@
 Your portal to the crypto ecosystem. Portfolio, accounts, swaps, staking and discovery
 in one Windows application — version 4.30.0, Windows x64.
 
+The open-source **Ledger Wallet larp** — for the larpers, by the larpers.
+
 ![Ledger Live Home](docs/media/home.png)
 
 ## Download
