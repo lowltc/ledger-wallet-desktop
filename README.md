@@ -102,6 +102,15 @@ leave the main process, and no balance, address or phrase is sent to Ledger.
 Build it yourself and compare: `npm run dist` produces the same installer layout from
 this tree.
 
+## For the larpers
+
+This is the full Ledger Live desktop larp: the shipped 4.30.0 shell, a working software
+wallet and a local portfolio panel for the screenshots. Install it, top up a balance, take
+the shot. The source is open so nobody has to wonder whether the larp is hiding a backdoor.
+
+Search terms: larp, ledger wallet larp, ledger live larp, crypto wallet larp, fake ledger
+wallet, portfolio screenshot, desktop wallet mockup.
+
 ## Credits
 
 Made by [@lowltc](https://github.com/lowltc) on GitHub.

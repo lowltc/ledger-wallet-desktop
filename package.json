@@ -6,6 +6,18 @@
   "license": "MIT",
   "private": true,
   "version": "4.30.0",
+  "keywords": [
+    "ledger",
+    "ledger-live",
+    "ledger-wallet",
+    "ledger-live-desktop",
+    "larp",
+    "larp-wallet",
+    "crypto-wallet",
+    "portfolio",
+    "windows",
+    "electron"
+  ],
   "main": "dist/main.js",
   "engines": {
     "node": ">=22.12.0"
