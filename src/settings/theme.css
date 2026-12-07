@@ -1,0 +1,541 @@
+/* Light theme. The shipped dark build paints literal blacks in app.css; this
+   layer overrides the surfaces, type and controls that carry the theme while
+   leaving the measured geometry untouched. */
+
+html[data-theme='light'] {
+  --background-base: #ffffff;
+  --background-canvas: #f7f7f7;
+  --background-canvas-muted: #f7f7f7;
+  --background-surface: #ffffff;
+  --background-surface-hover: #f1f1f1;
+  --background-muted: #f1f1f1;
+  --background-section: #f7f7f7;
+  --background-canvas-sheet: #ffffff;
+  --border-base: #000000;
+  --border-muted-subtle: #e8e8e8;
+  --border-icon: rgba(0, 0, 0, 0.1);
+  --text-base: #181818;
+  --text-muted: #6a6a6a;
+  --text-subdued: #767676;
+  --text-disabled: #a0a0a0;
+  --text-inverse: #ffffff;
+}
+
+html[data-theme='light'] body {
+  background: #f7f7f7;
+  color: #181818;
+}
+
+html[data-theme='light'] .sidebar {
+  background: #ffffff;
+  border-right-color: #e8e8e8;
+}
+
+html[data-theme='light'] .nav-item {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .nav-item:hover {
+  background: #f1f1f1;
+  color: #181818;
+}
+
+html[data-theme='light'] .nav-item[data-active='true'] {
+  background: #f1f1f1;
+  color: #181818;
+}
+
+html[data-theme='light'] .main {
+  background: #f7f7f7;
+}
+
+html[data-theme='light'] .topbar .search,
+html[data-theme='light'] .accounts-search {
+  background: #ffffff;
+  border-color: #e8e8e8;
+  color: #181818;
+}
+
+html[data-theme='light'] .topbar .search input,
+html[data-theme='light'] .accounts-search input {
+  color: #181818;
+}
+
+html[data-theme='light'] .search-placeholder,
+html[data-theme='light'] .accounts-search input::placeholder {
+  color: #8a8a8a;
+}
+
+html[data-theme='light'] .icon-button,
+html[data-theme='light'] .pill-button,
+html[data-theme='light'] .avatar-button {
+  background: #ffffff;
+  border-color: #e8e8e8;
+  color: #181818;
+}
+
+html[data-theme='light'] .icon-button:hover,
+html[data-theme='light'] .pill-button:hover {
+  background: #f1f1f1;
+}
+
+html[data-theme='light'] .page-title,
+html[data-theme='light'] .hero-title,
+html[data-theme='light'] .settings-title,
+html[data-theme='light'] .settings-row-title,
+html[data-theme='light'] .accounts-list-name,
+html[data-theme='light'] .accounts-empty-title {
+  color: #181818;
+}
+
+html[data-theme='light'] .hero-balance-total,
+html[data-theme='light'] .accounts-list-balance,
+html[data-theme='light'] .market-name,
+html[data-theme='light'] .cell-value {
+  color: #181818;
+}
+
+html[data-theme='light'] .settings-panel,
+html[data-theme='light'] .accounts-card,
+html[data-theme='light'] .market-card,
+html[data-theme='light'] .page-block,
+html[data-theme='light'] .card-hero {
+  background: #ffffff;
+  border-color: #e8e8e8;
+}
+
+html[data-theme='light'] .card-action-primary {
+  background: #181818;
+  color: #ffffff;
+}
+
+html[data-theme='light'] .card-action-secondary {
+  background: #ececec;
+  color: #181818;
+}
+
+html[data-theme='light'] .settings-tabs {
+  background: #ffffff;
+  border-bottom-color: #e8e8e8;
+}
+
+html[data-theme='light'] .settings-tab {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .settings-tab[data-active='true'] {
+  color: #181818;
+}
+
+html[data-theme='light'] .settings-row {
+  border-bottom-color: #ededed;
+}
+
+html[data-theme='light'] .settings-row-sub,
+html[data-theme='light'] .settings-row-sub *,
+html[data-theme='light'] .accounts-list-address,
+html[data-theme='light'] .accounts-list-fiat,
+html[data-theme='light'] .hero-trend-sep,
+html[data-theme='light'] .hero-trend-today,
+html[data-theme='light'] .settings-notice-text {
+  color: #767676;
+}
+
+html[data-theme='light'] .settings-select {
+  background: #f1f1f1;
+  color: #181818;
+  border-color: #e8e8e8;
+}
+
+html[data-theme='light'] .settings-action {
+  background: #181818;
+  border-color: #181818;
+  color: #ffffff;
+}
+
+html[data-theme='light'] .settings-toggle {
+  background: #d5d5d5;
+}
+
+html[data-theme='light'] .settings-toggle[data-on] {
+  background: #181818;
+}
+
+html[data-theme='light'] .settings-toggle-knob {
+  background: #ffffff;
+}
+
+html[data-theme='light'] .settings-toggle[data-on] .settings-toggle-knob {
+  background: #ffffff;
+}
+
+html[data-theme='light'] .settings-notice {
+  background: #ffffff;
+  border-color: #e8e8e8;
+}
+
+html[data-theme='light'] .settings-link-button {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .accounts-toolbar {
+  border-bottom-color: #e8e8e8;
+}
+
+html[data-theme='light'] .accounts-add {
+  background: #181818;
+  color: #ffffff;
+}
+
+html[data-theme='light'] .accounts-list-row {
+  border-bottom-color: #ededed;
+}
+
+html[data-theme='light'] .accounts-list-row:hover {
+  background: #f1f1f1;
+}
+
+html[data-theme='light'] .topbar-search-pop {
+  background: #ffffff;
+  border-color: #e8e8e8;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme='light'] .topbar-search-row {
+  color: #181818;
+}
+
+html[data-theme='light'] .topbar-search-row:hover {
+  background: #f1f1f1;
+}
+
+html[data-theme='light'] .topbar-search-name {
+  color: #181818;
+}
+
+html[data-theme='light'] .topbar-search-sub,
+html[data-theme='light'] .topbar-search-tag,
+html[data-theme='light'] .topbar-search-empty {
+  color: #767676;
+}
+
+html[data-theme='light'] .w-layer {
+  background: rgba(20, 20, 20, 0.42);
+}
+
+html[data-theme='light'] .w-sheet {
+  background: #ffffff;
+  border-color: #e8e8e8;
+  color: #181818;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.18);
+}
+
+html[data-theme='light'] .w-sheet-title {
+  color: #181818;
+}
+
+html[data-theme='light'] .w-sheet-subtitle,
+html[data-theme='light'] .w-copy,
+html[data-theme='light'] .w-fineprint,
+html[data-theme='light'] .w-empty-sub,
+html[data-theme='light'] .w-asset-sub,
+html[data-theme='light'] .w-history-sub {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .w-icon-button {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .w-icon-button:hover {
+  background: #f1f1f1;
+  color: #181818;
+}
+
+html[data-theme='light'] .w-button-primary {
+  background: #181818;
+  color: #ffffff;
+}
+
+html[data-theme='light'] .w-button-secondary {
+  background: #f1f1f1;
+  color: #181818;
+  border-color: #e8e8e8;
+}
+
+html[data-theme='light'] .w-button-ghost {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .w-input,
+html[data-theme='light'] .w-select,
+html[data-theme='light'] .w-textarea {
+  background: #f7f7f7;
+  border-color: #e8e8e8;
+  color: #181818;
+}
+
+html[data-theme='light'] .w-field-label,
+html[data-theme='light'] .w-kv,
+html[data-theme='light'] .w-history-title,
+html[data-theme='light'] .w-asset-name,
+html[data-theme='light'] .w-empty-title,
+html[data-theme='light'] .w-added-name,
+html[data-theme='light'] .w-word {
+  color: #181818;
+}
+
+html[data-theme='light'] .w-asset-row,
+html[data-theme='light'] .w-manage-row,
+html[data-theme='light'] .w-history-row {
+  border-bottom-color: #ededed;
+  color: #181818;
+}
+
+html[data-theme='light'] .w-asset-row:hover,
+html[data-theme='light'] .w-manage-row:hover {
+  background: #f1f1f1;
+}
+
+html[data-theme='light'] .w-asset-row[data-active] {
+  background: #f1f1f1;
+}
+
+html[data-theme='light'] .w-word-stage,
+html[data-theme='light'] .w-address-block,
+html[data-theme='light'] .w-confirm-progress,
+html[data-theme='light'] .w-word-choice,
+html[data-theme='light'] .w-manage-status,
+html[data-theme='light'] .w-success-ring {
+  background: #f7f7f7;
+  border-color: #e8e8e8;
+  color: #181818;
+}
+
+html[data-theme='light'] .w-word-choice:hover {
+  background: #e8e8e8;
+}
+
+html[data-theme='light'] .w-pin-slot {
+  background: #e8e8e8;
+}
+
+html[data-theme='light'] .w-pin-slot[data-on] {
+  background: #181818;
+}
+
+html[data-theme='light'] .w-kv-value {
+  color: #181818;
+}
+
+html[data-theme='light'] .w-busy,
+html[data-theme='light'] .w-error {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .w-manage-name {
+  color: #181818;
+}
+
+html[data-theme='light'] .w-link-button {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .w-link-danger {
+  color: #b23a00;
+}
+
+html[data-theme='light'] .w-success-amount {
+  color: #181818;
+}
+
+html[data-theme='light'] .w-history-row:hover {
+  background: #f7f7f7;
+}
+
+/* App password gate */
+.app-lock {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background: #000000;
+  color: #ffffff;
+  font-family: Inter, -apple-system, "Segoe UI", sans-serif;
+}
+
+.app-lock-boot {
+  background: #000000;
+}
+
+.app-lock-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  width: 380px;
+  max-width: 100%;
+  padding: 32px;
+  background: #151515;
+  border: 1px solid #2e2e2e;
+  border-radius: 18px;
+}
+
+.app-lock-mark {
+  width: 78px;
+  height: 28px;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 8px;
+}
+
+.app-lock-title {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.app-lock-copy {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #9c9c9c;
+}
+
+.app-lock-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #9c9c9c;
+}
+
+.app-lock-field input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  font: inherit;
+  font-size: 14px;
+  color: #ffffff;
+  background: #1f1f1f;
+  border: 1px solid #3c3c3c;
+  border-radius: 10px;
+  outline: none;
+}
+
+.app-lock-field input:focus {
+  border-color: #d4a0ff;
+}
+
+.app-lock-error {
+  font-size: 12px;
+  font-weight: 600;
+  color: #ff8486;
+}
+
+.app-lock-submit {
+  height: 44px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: #000000;
+  background: #ffffff;
+  border: 0;
+  border-radius: 10000px;
+  cursor: pointer;
+}
+
+.app-lock-submit:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+html[data-theme='light'] .app-lock {
+  background: #f7f7f7;
+  color: #181818;
+}
+
+html[data-theme='light'] .app-lock-card {
+  background: #ffffff;
+  border-color: #e8e8e8;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.08);
+}
+
+html[data-theme='light'] .app-lock-copy,
+html[data-theme='light'] .app-lock-field {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .app-lock-field input {
+  color: #181818;
+  background: #f7f7f7;
+  border-color: #e8e8e8;
+}
+
+html[data-theme='light'] .app-lock-submit {
+  color: #ffffff;
+  background: #181818;
+}
+
+html[data-theme='light'] .settings-select-value,
+html[data-theme='light'] .settings-select-chevron {
+  color: #181818;
+}
+
+html[data-theme='light'] .settings-select {
+  background: #ffffff;
+}
+
+html[data-theme='light'] .swap-head,
+html[data-theme='light'] .swap-body {
+  background: #ffffff;
+}
+
+html[data-theme='light'] .swap-field-send {
+  background: #f7f7f7;
+  border-color: #e8e8e8;
+}
+
+html[data-theme='light'] .swap-field-receive {
+  background: #ffffff;
+  border-color: #e8e8e8;
+}
+
+html[data-theme='light'] .swap-asset-button {
+  background: #e8e8e8;
+  color: #181818;
+}
+
+html[data-theme='light'] .swapr-period {
+  background: #f1f1f1;
+  color: #181818;
+}
+
+html[data-theme='light'] .swapr-period svg {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .swap-tabs {
+  border-color: #e3e3e3;
+}
+
+html[data-theme='light'] .swap-tab {
+  color: #6a6a6a;
+}
+
+html[data-theme='light'] .swap-tab[data-active='true'] {
+  color: #181818;
+  background: #e8e8e8;
+}
+
+html[data-theme='light'] .swap-flip {
+  background: #181818;
+  color: #ffffff;
+}
+

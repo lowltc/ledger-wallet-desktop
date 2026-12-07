@@ -1,0 +1,296 @@
+[
+ {
+  "title": "[Ledger] Refer a friend",
+  "domain": "refer-a-friend.ledger.com",
+  "body": "Refer your friends and earn Bitcoin!",
+  "letter": null,
+  "icon": "../static/discover/card-00.png"
+ },
+ {
+  "title": "Lido",
+  "domain": "stake.lido.fi",
+  "body": "Lido is a liquid staking protocol on Ethereum. You can stake your ETH to get stETH, a liquid token that accrues staking rewards and can be used across DeFi to earn additional rewards. stETH combines battle-tested security, deep liquidity, and extensive ecosystem integrations.",
+  "letter": null,
+  "icon": "../static/discover/card-01.png"
+ },
+ {
+  "title": "Ledger Recover",
+  "domain": "Provided by Coincover",
+  "body": "Restore access to your own wallet whenever you need it.",
+  "letter": null,
+  "icon": "../static/discover/card-02.png"
+ },
+ {
+  "title": "P2P.org - TON Staking",
+  "domain": "ledger-live.p2p.org",
+  "body": "Access rewards by staking through TonWhales’ audited smart contracts.",
+  "letter": null,
+  "icon": "../static/discover/card-03.png"
+ },
+ {
+  "title": "Revoke.cash",
+  "domain": "revoke.cash",
+  "body": "Revoke token approvals you granted on Ethereum and over 100 other networks.",
+  "letter": null,
+  "icon": "../static/discover/card-04.png"
+ },
+ {
+  "title": "Midas",
+  "domain": "midas.app",
+  "body": "Midas is a platform for composable onchain investment products that provide access to institutional strategies.",
+  "letter": null,
+  "icon": "../static/discover/card-05.png"
+ },
+ {
+  "title": "Lombard",
+  "domain": "ledger-live.lombard.finance",
+  "body": "Earn on your Bitcoin and access the liquid, yield-bearing LBTC.",
+  "letter": null,
+  "icon": "../static/discover/card-06.png"
+ },
+ {
+  "title": "Coinbase Staking",
+  "domain": "cdp.coinbase.com",
+  "body": "Natively stake any amount of ETH directly from Ledger Wallet using Coinbase's validators — no 32 ETH minimum required. Enjoy seamless staking and auto-compounded rewards.",
+  "letter": null,
+  "icon": "../static/discover/card-07.png"
+ },
+ {
+  "title": "Stader Labs - Ethereum Staking",
+  "domain": "staderlabs.com",
+  "body": "Our liquid staking solution allows users to stake ETH and get a fungible liquid token(ETHx) back that shows their claim to the underlying staked assets. We work with the ecosystem projects to ensure wide usability of these tokens on DEXs, lending/borrowing protocols, yield aggregators and more.",
+  "letter": null,
+  "icon": "../static/discover/card-08.png"
+ },
+ {
+  "title": "Kelp DAO - Liquid restaking",
+  "domain": "kerneldao.com",
+  "body": "Kelp DAO is a liquid restaking protocol that has built rsETH (an LRT) on EigenLayer for Ethereum. Users can deposit ETH or LSTs to get rsETH and then use it in 50+ DeFI opportunities to maximise rewards.",
+  "letter": null,
+  "icon": "../static/discover/card-09.png"
+ },
+ {
+  "title": "1inch",
+  "domain": "deeplink-redirector-live-app.pages.dev",
+  "body": "Exchange crypto via a Defi/DEX aggregator on Ethereum mainnet, BSC or Polygon",
+  "letter": null,
+  "icon": "../static/discover/card-10.png"
+ },
+ {
+  "title": "P2P Staking",
+  "domain": "eth-ledger-live-next.p2p.org",
+  "body": "P2P.org offers secure ETH staking with 99.99% uptime and audited SOC 2-certified infrastructure. Funds remain non-custodial and unpooled. P2P.org’s MEV strategy is OFAC-compliant and built for long-term performance. Trusted by institutions, now available to all.",
+  "letter": null,
+  "icon": "../static/discover/card-11.png"
+ },
+ {
+  "title": "Figment",
+  "domain": "dapp.figment.io",
+  "body": "Secure, user-friendly ETH, SOL and BTC earning for Ledger Wallet users. Figment’s non-pooled, non-custodial solution ensures your funds are never mixed with others and your ETH rewards are sent to your wallet automatically, without the need to claim them manually.",
+  "letter": null,
+  "icon": "../static/discover/card-12.png"
+ },
+ {
+  "title": "MoonPay",
+  "domain": "buy.moonpay.com",
+  "body": "A fast, simple, and secure way to buy crypto.",
+  "letter": null,
+  "icon": "../static/discover/card-13.png"
+ },
+ {
+  "title": "BTC Direct",
+  "domain": "ledger.btcdirect.eu",
+  "body": "With BTC Direct, European users can buy and sell crypto using a local payment method.",
+  "letter": null,
+  "icon": "../static/discover/card-14.png"
+ },
+ {
+  "title": "Kiln Staking",
+  "domain": "ledger-staking.widget.kiln.fi",
+  "body": "You can stake any amount of ETH via Kiln with a dedicated validator (32 ETH+) or pooled staking – and monitor your performance on the go.",
+  "letter": null,
+  "icon": "../static/discover/card-15.png"
+ },
+ {
+  "title": "Redeem my Crypto Voucher",
+  "domain": "refer-a-friend.ledger.com",
+  "body": "You received a crypto voucher when purchasing a Ledger product? Claim it here.",
+  "letter": null,
+  "icon": "../static/discover/card-16.png"
+ },
+ {
+  "title": "Ramp Network",
+  "domain": "integrations.rampnetwork.com",
+  "body": "An easy, low-fee and secure way to buy your favorite crypto assets.",
+  "letter": null,
+  "icon": "../static/discover/card-17.png"
+ },
+ {
+  "title": "Transak",
+  "domain": "deeplink-redirector-live-app.pages.dev",
+  "body": "Buy 180+ different cryptocurrencies across 75+ blockchains easily by card or bank transfer and other payment methods. Transak accepts over 45 fiat currencies from 188+ countries and territories.",
+  "letter": null,
+  "icon": "../static/discover/card-18.png"
+ },
+ {
+  "title": "Stader Labs - BNB Liquid Staking",
+  "domain": "staderlabs.com",
+  "body": "BNB staking provider",
+  "letter": null,
+  "icon": "../static/discover/card-19.png"
+ },
+ {
+  "title": "Stader Labs - Polygon Liquid Staking",
+  "domain": "staderlabs.com",
+  "body": "POL staking provider",
+  "letter": null,
+  "icon": "../static/discover/card-20.png"
+ },
+ {
+  "title": "WalletConnect",
+  "domain": "wc.apps.ledger.com",
+  "body": "WalletConnect is an open source protocol for connecting decentralised applications to mobile wallets with QR code scanning or deep linking. V2 introduces new features, including the ability to connect to multiple dapps in parallel with multiple accounts. It's important to note that not all dapps currently support V2",
+  "letter": null,
+  "icon": "../static/discover/card-21.png"
+ },
+ {
+  "title": "Sardine",
+  "domain": "crypto.sardine.ai",
+  "body": "Sardine provides an onramp solution to buy crypto with your Bank, Visa or MasterCard",
+  "letter": null,
+  "icon": "../static/discover/card-22.png"
+ },
+ {
+  "title": "Banxa",
+  "domain": "ledger.banxa.com",
+  "body": "Banxa supports the widest choice of payment options locally and globally, enabling people to purchase crypto",
+  "letter": null,
+  "icon": "../static/discover/card-23.png"
+ },
+ {
+  "title": "StackinSat",
+  "domain": "stackinsat.com",
+  "body": "StackinSat allows individuals and businesses to buy and hold bitcoins with the DCA method.",
+  "letter": null,
+  "icon": "../static/discover/card-24.png"
+ },
+ {
+  "title": "Onmeta",
+  "domain": "platform.onmeta.in",
+  "body": "With Onmeta you can buy or sell crypto currencies with local payment methods for India and the Philippines.",
+  "letter": null,
+  "icon": "../static/discover/card-25.png"
+ },
+ {
+  "title": "Bity",
+  "domain": "ledger-live.bity.com",
+  "body": "A simple and secure way to buy, sell and swap your crypto",
+  "letter": "B",
+  "icon": null
+ },
+ {
+  "title": "ONRAMP.MONEY",
+  "domain": "onramp.money",
+  "body": "With Onramp you can buy over 400 cryptocurrencies with local payment methods in INR, TRY, AED and MXN",
+  "letter": null,
+  "icon": "../static/discover/card-27.png"
+ },
+ {
+  "title": "Guardarian",
+  "domain": "payments.guardarian.com",
+  "body": "With Guardarian, users can buy & sell 450+ cryptocurrencies paired with 40+ fiat through Google and Apple Pay, Revolut Pay and Visa/Mastercard.",
+  "letter": null,
+  "icon": "../static/discover/card-28.png"
+ },
+ {
+  "title": "Zenledger",
+  "domain": "ledgerwallet.zenledger.io",
+  "body": "Crypto Tax Software",
+  "letter": null,
+  "icon": "../static/discover/card-29.png"
+ },
+ {
+  "title": "CoinLedger",
+  "domain": "coinledger.io",
+  "body": "A crypto tax tool that supports over 400+ exchanges, tracks your gains, and generates tax forms for free.",
+  "letter": null,
+  "icon": "../static/discover/card-30.png"
+ },
+ {
+  "title": "Bitrefill",
+  "domain": "embed.bitrefill.com",
+  "body": "Purchase gift cards and top up airtime using your choice of Bitcoin, Ethereum, USDT (Ethereum, Polygon, Tron), USDC (Ethereum, Polygon), Dogecoin, Litecoin, or Dash.",
+  "letter": null,
+  "icon": "../static/discover/card-31.png"
+ },
+ {
+  "title": "Zerion",
+  "domain": "app.zerion.io",
+  "body": "The smart way to manage your defi portfolio.",
+  "letter": null,
+  "icon": "../static/discover/card-32.png"
+ },
+ {
+  "title": "Yield.xyz",
+  "domain": "ledger-live.stakek.it",
+  "body": "Yield.xyz provides staking, liquid staking, yield vaults, and lending pools covering more than 40 blockchain networks.",
+  "letter": null,
+  "icon": "../static/discover/card-33.png"
+ },
+ {
+  "title": "Alchemy Pay",
+  "domain": "ramp.alchemypay.org",
+  "body": "Bridging the Fiat and Crypto Global Economies.",
+  "letter": null,
+  "icon": "../static/discover/card-34.png"
+ },
+ {
+  "title": "Crypto.com Pay On Ramp",
+  "domain": "pay-onramp.crypto.com",
+  "body": "The easiest way to buy Cryptocurrencies. Buy your favorite cryptocurrency using any Credit Card, Debit Card or Crypto.com App account",
+  "letter": null,
+  "icon": "../static/discover/card-35.png"
+ },
+ {
+  "title": "Claim your NFT",
+  "domain": "refer-a-friend.ledger.com",
+  "body": "You received an NFT Voucher with a redemption code. Use the code now to claim your unique NFT.",
+  "letter": null,
+  "icon": "../static/discover/card-36.png"
+ },
+ {
+  "title": "Ledger Shop",
+  "domain": "shop.ledger.com",
+  "body": "The secure gateway to all your crypto needs",
+  "letter": null,
+  "icon": "../static/discover/card-37.png"
+ },
+ {
+  "title": "Kiln DeFi",
+  "domain": "ledger-defi.widget.kiln.fi",
+  "body": "Lend your stablecoin on all major DeFi protocols via Kiln DeFi.",
+  "letter": null,
+  "icon": "../static/discover/card-38.png"
+ },
+ {
+  "title": "Velora",
+  "domain": "deeplink-redirector-live-app.pages.dev",
+  "body": "Velora aggregates and provides the quotes from decentralised exchanges to swap crypto.",
+  "letter": null,
+  "icon": "../static/discover/card-39.png"
+ },
+ {
+  "title": "Chorus One Staking",
+  "domain": "staking.chorus.one",
+  "body": "Stake ETH with Chorus One's MEV Max Pool and earn maximum MEV rewards with enterprise-grade security.",
+  "letter": null,
+  "icon": "../static/discover/card-40.png"
+ },
+ {
+  "title": "Cash-to-Stablecoin",
+  "domain": "consumer.noah.com",
+  "body": "Provided by NOAH",
+  "letter": null,
+  "icon": "../static/discover/card-41.png"
+ }
+]

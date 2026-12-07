@@ -1,0 +1,100 @@
+{
+  "name": "ledger-live-desktop",
+  "productName": "Ledger Wallet",
+  "description": "Ledger Wallet - Desktop",
+  "author": "Ledger Wallet Team <team-live@ledger.fr>",
+  "license": "MIT",
+  "private": true,
+  "version": "4.30.0",
+  "main": "dist/main.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lowltc/ledger-wallet-desktop.git"
+  },
+  "homepage": "https://github.com/lowltc/ledger-wallet-desktop#readme",
+  "bugs": {
+    "url": "https://github.com/lowltc/ledger-wallet-desktop/issues"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "npm run build && electron .",
+    "dist": "npm run build && electron-builder --win --x64",
+    "test": "node scripts/test-funding.js",
+    "test:wallet": "node scripts/wallet-test.js"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.9.7",
+    "@noble/hashes": "^1.8.0",
+    "@scure/base": "^1.2.6",
+    "@scure/bip32": "^1.7.0",
+    "@scure/bip39": "^1.6.0",
+    "@scure/btc-signer": "^1.8.1",
+    "@solana/web3.js": "^1.98.4",
+    "bignumber.js": "9.1.2",
+    "chart.js": "2.9.4",
+    "ethers": "^6.17.0",
+    "i18next": "25.5.3",
+    "lottie-web": "5.13.0",
+    "qrcode": "^1.5.4",
+    "react": "19.1.4",
+    "react-dom": "19.1.4",
+    "react-i18next": "16.0.0",
+    "react-router": "7.12.0",
+    "ripple-binary-codec": "^2.11.0",
+    "ripple-keypairs": "^3.1.0",
+    "styled-components": "6.1.19",
+    "tronweb": "^6.5.1"
+  },
+  "devDependencies": {
+    "electron": "45.3.2",
+    "electron-builder": "26.0.12",
+    "esbuild": "0.25.10",
+    "playwright-core": "^1.65.2"
+  },
+  "build": {
+    "appId": "com.ledger.live",
+    "productName": "Ledger Wallet",
+    "copyright": "Copyright © 2026 Ledger Wallet Team",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "afterPack": "scripts/after-pack.js",
+    "npmRebuild": false,
+    "files": [
+      "dist/**/*",
+      "static/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icons/icon.ico",
+      "artifactName": "ledger-live-desktop-${version}-win-${arch}.${ext}",
+      "legalTrademarks": "",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "build/icons/icon.ico",
+      "uninstallerIcon": "build/icons/uninstaller.ico",
+      "shortcutName": "Ledger Wallet",
+      "deleteAppDataOnUninstall": false
+    }
+  },
+  "allowScripts": {
+    "esbuild@0.25.10": true,
+    "electron@45.3.2": true
+  }
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "label": "NVDAB",
+    "w": 99.5,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102173743/large/nvidia-tokenized-bStocks-nvdab.png"
+  },
+  {
+    "label": "NVDAX",
+    "w": 100,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png"
+  },
+  {
+    "label": "SPCXB",
+    "w": 97.2,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102173888/large/bstocks_spacex.png"
+  },
+  {
+    "label": "CRCLX",
+    "w": 97.5,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/66918/large/CRCLx.png"
+  },
+  {
+    "label": "GOOGLB",
+    "w": 110,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102174363/large/googlb-bstocks.png"
+  },
+  {
+    "label": "QQQX",
+    "w": 91.9,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/66696/large/QQQx.png"
+  },
+  {
+    "label": "SPYX",
+    "w": 87.6,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/66695/large/Ticker_SPX__Company_Name_SP500__size_200x200_2x.png"
+  },
+  {
+    "label": "GOOGLX",
+    "w": 110.4,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/55610/large/Ticker_GOOG__Company_Name_Alphabet_Inc.__size_200x200_2x.png"
+  },
+  {
+    "label": "IVVON",
+    "w": 94.9,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/68650/large/ivvon_160x160.png"
+  },
+  {
+    "label": "INTCB",
+    "w": 92.6,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102176876/large/intcb.png"
+  },
+  {
+    "label": "NBISB",
+    "w": 91.7,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102174367/large/nbisb-bstocks.png"
+  },
+  {
+    "label": "QQQON",
+    "w": 103.8,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/68654/large/qqqon_160x160.png"
+  },
+  {
+    "label": "SECZ",
+    "w": 87.2,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102174282/large/secz_logo.png"
+  },
+  {
+    "label": "MSTRB",
+    "w": 99.5,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102176875/large/mstrb.png"
+  },
+  {
+    "label": "TSLAON",
+    "w": 107.5,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/68628/large/tslaon_160x160.png"
+  },
+  {
+    "label": "ANTX",
+    "w": 89.4,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102180104/large/ANTx.png"
+  },
+  {
+    "label": "MUON",
+    "w": 94.4,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/68574/large/muon_160x160.png"
+  },
+  {
+    "label": "RSPCX",
+    "w": 97.1,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102173863/large/rspcx.jpg"
+  },
+  {
+    "label": "SNDKX",
+    "w": 98.8,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102172849/large/sndkx.png"
+  },
+  {
+    "label": "NVDA",
+    "w": 90.3,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102174110/large/0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec.png"
+  },
+  {
+    "label": "SOXLB",
+    "w": 96.4,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102174369/large/soxlb-bstocks.png"
+  },
+  {
+    "label": "CRCLB",
+    "w": 97.1,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102173742/large/circle-internet-group-tokenized-bStocks-crclb.png"
+  },
+  {
+    "label": "STRCX",
+    "w": 97.3,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/71033/large/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png"
+  },
+  {
+    "label": "MSTRX",
+    "w": 100,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/55631/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png"
+  },
+  {
+    "label": "MUB",
+    "w": 82.4,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102173741/large/micron-technology-tokenized-bStocks-mub.png"
+  },
+  {
+    "label": "SPCXX",
+    "w": 97.7,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102173688/large/SPCXx.png"
+  },
+  {
+    "label": "TSLAX",
+    "w": 96.4,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png"
+  },
+  {
+    "label": "CRCLON",
+    "w": 108.7,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/68595/large/crclon_160x160.png"
+  },
+  {
+    "label": "SPYON",
+    "w": 98.6,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/68655/large/spyon_160x160.png"
+  },
+  {
+    "label": "STRCON",
+    "w": 109.1,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102173053/large/stretch.png"
+  },
+  {
+    "label": "SKHYB",
+    "w": 98,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102174549/large/skhynix.png"
+  },
+  {
+    "label": "NVDAON",
+    "w": 111,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/68623/large/nvdaon_160x160.png"
+  },
+  {
+    "label": "KORUB",
+    "w": 98.4,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102174771/large/korub.png"
+  },
+  {
+    "label": "INTCX",
+    "w": 92.9,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/55615/large/Ticker_INTC__Company_Name_Intel_Corp__size_200x200_2x.png"
+  },
+  {
+    "label": "SPYB",
+    "w": 87.2,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102174366/large/spyb-bstocks.png"
+  },
+  {
+    "label": "BNCB",
+    "w": 89.2,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102178415/large/CEA_bstock.png"
+  },
+  {
+    "label": "GOOGLON",
+    "w": 121.6,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/68606/large/googlon_160x160.png"
+  },
+  {
+    "label": "BCSPX",
+    "w": 97.4,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/31891/large/bCSPX_200p.png"
+  },
+  {
+    "label": "SLVON",
+    "w": 97,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/68651/large/slvon_160x160.png"
+  },
+  {
+    "label": "SPY",
+    "w": 78,
+    "src": "https://proxycgassets.api.live.ledger.com/coins/images/102174115/large/0x117cc2133c37b721f49de2a7a74833232b3b4c0c.png"
+  }
+]

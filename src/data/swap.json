@@ -1,0 +1,20 @@
+{
+  "tabs": ["Swap", "History"],
+  "stablecoins": [
+    { "name": "USD Coin", "ticker": "USDC", "marketId": "usd-coin", "rate": "3.87% APY" },
+    { "name": "Tether USD", "ticker": "USDT", "marketId": "tether", "rate": "2.77% APY" }
+  ],
+  "trending": [
+    { "name": "Bitway Token", "ticker": "BTW", "marketId": "bitway", "fallback": 24.13 },
+    { "name": "Pump", "ticker": "PUMP", "marketId": "pump-fun", "fallback": 8.41 },
+    { "name": "NEAR", "ticker": "NEAR", "marketId": "near", "fallback": 6.72 },
+    { "name": "Arbitrum", "ticker": "ARB", "marketId": "arbitrum", "fallback": 5.97 },
+    { "name": "Venice Token", "ticker": "VVV", "marketId": "venice-token", "fallback": 5.8 }
+  ],
+  "period": "1D",
+  "disclaimer": "Market data is for informational purposes and does not constitute any recommendation or financial advice.",
+  "feedback": {
+    "label": "Share your feedback for a better experience",
+    "href": "https://form.typeform.com/to/FIHc3fk2#source=desktop"
+  }
+}

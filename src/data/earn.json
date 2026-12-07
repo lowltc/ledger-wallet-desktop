@@ -1,0 +1,35 @@
+{
+  "crowdFavorites": {
+    "total": 34,
+    "items": [
+      { "name": "Ethereum", "ticker": "ETH", "rate": "~2.68% APY" },
+      { "name": "Solana", "ticker": "SOL", "rate": "~5.05% APY" },
+      { "name": "Tether USD", "ticker": "USDT", "rate": "~2.77% NRR", "network": "ETH" },
+      { "name": "USD Coin", "ticker": "USDC", "rate": "~3.82% NRR", "network": "ETH" },
+      { "name": "Tron", "ticker": "TRX", "rate": "~3.05% APY" },
+      { "name": "NEAR", "ticker": "NEAR", "rate": "~4.92% APY" },
+      { "name": "Cardano", "ticker": "ADA", "rate": "~2.09% APY" },
+      { "name": "Gram", "ticker": "GRAM", "rate": "~13.09% APY" },
+      { "name": "Sui", "ticker": "SUI", "rate": "~1.23% APY" },
+      { "name": "Polkadot", "ticker": "DOT", "rate": "~2.80% APY" },
+      { "name": "Bitcoin", "ticker": "BTC", "rate": "~1.27% APY" },
+      { "name": "Cosmos", "ticker": "ATOM", "rate": "~19.54% APY" }
+    ]
+  },
+  "topStablecoins": {
+    "items": [
+      { "name": "Tether USD", "ticker": "USDT", "rate": "~2.77% NRR", "network": "ETH" },
+      { "name": "USD Coin", "ticker": "USDC", "rate": "~3.82% NRR", "network": "ETH" },
+      { "name": "Dai Stablecoin v2.0", "ticker": "DAI", "rate": "~1.06% NRR", "network": "ETH" },
+      { "name": "USDS Stablecoin", "ticker": "USDS", "rate": "~3.29% NRR", "network": "ETH" },
+      { "name": "USDe", "ticker": "USDE", "rate": "~4.50% APY", "network": "ETH" },
+      { "name": "USDC", "ticker": "USDC", "rate": "~4.63% APY", "network": "ARC" }
+    ]
+  },
+  "howItWorks": [
+    "Rewards",
+    "Time Commitment",
+    "Security"
+  ],
+  "disclaimer": "Rewards are not guaranteed. Ledger provides no financial advice or recommendation. The reward rate and rewards may vary and are provided by third parties."
+}

@@ -1,0 +1,632 @@
+/* Local portfolio layer. Scoped under .hv- so nothing here can leak into the
+   shipped layout, and nothing in the shipped stylesheet reaches in. */
+
+.hv-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-family: Inter, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hv-dialog {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  background: rgb(28, 29, 31);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  color: #fff;
+}
+
+.hv-dialog-pin {
+  width: 340px;
+  padding: 20px 20px 28px;
+}
+
+.hv-dialog-main {
+  width: 520px;
+  padding: 20px 20px 18px;
+}
+
+.hv-icon-button {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: rgb(148, 148, 148);
+}
+
+.hv-icon-button:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.hv-pin-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hv-pin-title {
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: rgb(148, 148, 148);
+}
+
+.hv-pin-body {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 26px;
+}
+
+.hv-pin-slots {
+  display: flex;
+  gap: 10px;
+}
+
+.hv-pin-slot {
+  width: 14px;
+  height: 14px;
+  border: 1px solid rgb(88, 88, 88);
+  border-radius: 50%;
+}
+
+.hv-pin-slot[data-on='true'] {
+  border-color: rgb(187, 176, 255);
+  background: rgb(187, 176, 255);
+}
+
+.hv-pin-input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: transparent;
+  caret-color: transparent;
+  opacity: 0.01;
+  text-align: center;
+}
+
+.hv-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.hv-head-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hv-head-title {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+  color: rgb(148, 148, 148);
+}
+
+.hv-head-total {
+  letter-spacing: -1.2px;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.hv-rows {
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
+  max-height: min(46vh, 420px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.hv-rows::-webkit-scrollbar {
+  width: 8px;
+}
+
+.hv-rows::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.hv-rows::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.hv-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 10px 0;
+}
+
+.hv-coin {
+  display: flex;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.hv-coin img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.hv-row-meta {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+}
+
+.hv-row-name {
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: #fff;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hv-row-ticker {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: rgb(148, 148, 148);
+}
+
+.hv-row-amounts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.hv-amount-input {
+  width: 190px;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  text-align: right;
+  outline: none;
+}
+
+.hv-amount-input:hover {
+  border-bottom-color: rgba(255, 255, 255, 0.14);
+}
+
+.hv-amount-input:focus {
+  border-bottom-color: rgb(187, 176, 255);
+}
+
+.hv-row-fiat {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: rgb(148, 148, 148);
+}
+
+.hv-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  padding-top: 14px;
+}
+
+.hv-lock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hv-toggle {
+  position: relative;
+  display: block;
+  width: 40px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: rgb(39, 39, 39);
+  transition: background-color 200ms;
+}
+
+.hv-toggle[data-on='true'] {
+  background: rgb(139, 128, 219);
+}
+
+.hv-toggle-knob {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #000;
+  transition: transform 200ms;
+}
+
+.hv-toggle[data-on='true'] .hv-toggle-knob {
+  transform: translateX(16px);
+}
+
+.hv-lock-label {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: rgb(148, 148, 148);
+}
+
+.hv-fiat-input {
+  width: 150px;
+  margin-left: auto;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  padding: 6px 10px;
+  background: rgb(19, 18, 20);
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+  text-align: right;
+  outline: none;
+}
+
+.hv-fiat-input:focus {
+  border-color: rgb(187, 176, 255);
+}
+
+.hv-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.hv-primary {
+  height: 34px;
+  border-radius: 4px;
+  padding: 0 15px;
+  background: rgb(187, 176, 255);
+  color: #000;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+}
+
+.hv-primary:disabled {
+  opacity: 0.4;
+}
+
+.hv-secondary {
+  height: 34px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  padding: 0 15px;
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+}
+
+.hv-secondary:disabled {
+  opacity: 0.4;
+}
+
+.hv-dialog-move {
+  width: 420px;
+  padding: 20px;
+}
+
+.hv-move-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hv-move-title {
+  letter-spacing: -1px;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.hv-move-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 16px;
+}
+
+.hv-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hv-field-label {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+  color: rgb(148, 148, 148);
+}
+
+.hv-field select,
+.hv-amount-field {
+  width: 100%;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  padding: 0 12px;
+  background: rgb(19, 18, 20);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 500;
+  outline: none;
+}
+
+.hv-field select:focus,
+.hv-amount-field:focus {
+  border-color: rgb(187, 176, 255);
+}
+
+.hv-amount-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hv-amount-field {
+  padding-right: 92px;
+}
+
+.hv-amount-unit {
+  position: absolute;
+  right: 56px;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+  color: rgb(148, 148, 148);
+}
+
+.hv-max {
+  position: absolute;
+  right: 8px;
+  height: 26px;
+  border-radius: 4px;
+  padding: 0 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-family: inherit;
+  font-size: 11px;
+  line-height: 26px;
+  font-weight: 600;
+}
+
+.hv-move-summary {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: rgb(148, 148, 148);
+}
+
+.hv-move-progress {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 32px 0 24px;
+}
+
+.hv-ring {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+}
+
+.hv-ring-check {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(187, 176, 255);
+}
+
+.hv-progress-label {
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.hv-progress-sub {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: rgb(148, 148, 148);
+}
+
+/* Add funds: the wallet's own accounts, read straight from the service. */
+.hv-dialog-fund {
+  width: 560px;
+  padding: 20px;
+}
+
+.hv-fund-rows {
+  display: flex;
+  max-height: min(56vh, 460px);
+  flex-direction: column;
+  margin-top: 10px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.hv-fund-rows::-webkit-scrollbar {
+  width: 8px;
+}
+
+.hv-fund-rows::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.hv-fund-rows::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.hv-fund-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 11px 0 12px;
+}
+
+.hv-fund-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hv-fund-balance {
+  margin-left: auto;
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.hv-fund-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 8px;
+  padding-left: 44px;
+}
+
+.hv-fund-label {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: rgb(148, 148, 148);
+}
+
+.hv-fund-input {
+  width: 132px;
+  height: 34px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  padding: 0 10px;
+  background: rgb(19, 18, 20);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 500;
+  outline: none;
+}
+
+.hv-fund-input:focus {
+  border-color: rgb(187, 176, 255);
+}
+
+.hv-fund-unit {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+  color: rgb(148, 148, 148);
+}
+
+.hv-fund-add {
+  height: 34px;
+  border-radius: 4px;
+  padding: 0 14px;
+  background: rgb(187, 176, 255);
+  color: #000;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+}
+
+.hv-fund-add:disabled {
+  opacity: 0.4;
+}
+
+.hv-fund-reset {
+  margin-left: auto;
+  font-family: inherit;
+  font-size: 11px;
+  line-height: 18px;
+  font-weight: 600;
+  color: rgb(148, 148, 148);
+}
+
+.hv-fund-reset:hover {
+  color: #fff;
+}
+
+.hv-fund-reset:disabled {
+  opacity: 0.3;
+}
+
+.hv-fund-empty {
+  padding: 28px 0 12px;
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 500;
+  color: rgb(148, 148, 148);
+}
+
+.hv-fund-error {
+  min-height: 18px;
+  padding-top: 8px;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: rgb(255, 120, 120);
+}
+
+.hv-amount-static {
+  width: 190px;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 600;
+  color: #fff;
+  text-align: right;
+}
