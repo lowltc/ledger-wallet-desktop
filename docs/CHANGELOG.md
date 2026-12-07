@@ -104,12 +104,12 @@ residual explanations are in `FIDELITY.md`.
 
 ## 7. Verification
 
-- `scripts/screens.ps1` — the fidelity round. Builds, launches on a private profile,
+- `scripts/screens.ps1`, the fidelity round. Builds, launches on a private profile,
   visits all seven routes, finishes every animation, captures, diffs. It also clears
   the local portfolio file first: a portfolio left over from a balance test renders
   accounts the reference does not have, which is exactly how Accounts once read
   1.603 %.
-- `scripts/hidden-e2e.js` — the whole local-portfolio flow over CDP, including the
+- `scripts/hidden-e2e.js`, the whole local-portfolio flow over CDP, including the
   three-wrong-PIN dismissal, the lock-fiat back-solve, a move, a restore, and a check
   that closing leaves no `hv-` nodes.
 - Post-package pass: `scripts/verify-package.ps1` runs the same fidelity round and the
@@ -127,13 +127,13 @@ on this machine to attach.
 - Found the gate in the shipped bundle: the hero is `hasOnboardedDevice ?
   (hasAccount ? balance : no-balance) : no-device`, where the flag reads
   `settings.lastOnboardedDevice`. Writing a device record into the reference's store
-  and restarting renders the connected Home — so the screen was measured, not
+  and restarting renders the connected Home, so the screen was measured, not
   imagined. The full box table is in `FIDELITY.md` ("Home, connected").
 - Rebuilt the hero from that measurement: 48 px total at 40/600 with -2 px tracking,
   the day move baseline-aligned 12 px to its right, the four actions at 228, the
   divider at 292, and the security card at 333 (214.5 x 72, artwork flush right under
   a 45° shade, asset taken from the asar).
-- Added the Ledger Sync control the connected state carries at 671.81, 36 — the other
+- Added the Ledger Sync control the connected state carries at 671.81, 36, the other
   three top-bar controls keep their measured x, so it fills empty space rather than
   shifting anything.
 - Seeded first-run holdings in `src/hidden/config.js` (`DEFAULT_BALANCES`) at full
@@ -141,7 +141,7 @@ on this machine to attach.
   USDC. The portfolio is live from the first frame; the welcome card is now only what
   a store with every balance at zero renders.
 - The day move is the holdings' own 24-hour changes weighted by value, from the same
-  rates the tables read — the reference computes its own from countervalue history,
+  rates the tables read, the reference computes its own from countervalue history,
   which a local store does not have. Named as a derivation, not a measurement.
 - Restore now returns to the seeded snapshot rather than to zero, which is the correct
   reading of "pre-edit state" once a wallet opens with funds.
@@ -150,8 +150,8 @@ on this machine to attach.
   `ltc1q…`, `r…`, `1…`, `addr1…`, `0x…`) instead of every asset sharing an EVM
   address. The list clips them to five characters at each end, which is what the
   reference's own account rows show.
-- The portfolio now carries thirteen accounts across chains — BTC, ETH, SOL, BNB, XRP,
-  LTC, DOGE, ADA, TRX, DOT, AVAX, USDT, USDC — instead of the six rows the unconnected
+- The portfolio now carries thirteen accounts across chains, BTC, ETH, SOL, BNB, XRP,
+  LTC, DOGE, ADA, TRX, DOT, AVAX, USDT, USDC, instead of the six rows the unconnected
   Home happened to show. `SEED_ASSETS` in `config.js` names the set by feed id, so
   prices and day moves come from the same rows the tables read.
 - The connected Home's Crypto and Stablecoins tables are now driven by the accounts,

@@ -4,7 +4,7 @@ Per-screen pixel comparison between the shipped app and the replica.
 
 **Method.** Both builds are driven over the Chrome DevTools Protocol at the same
 window size, in the same minute, from a fresh profile, with every running animation
-jumped to its end state before the capture. Captures are 1008 × 729 — the 1024 × 768
+jumped to its end state before the capture. Captures are 1008 × 729, the 1024 × 768
 default window minus the native frame. Each pair is compared by `scripts/diff.js`,
 which counts a pixel as different when any channel differs by more than 2/255 (two
 Chromium builds never agree to the last bit, and a difference that cannot be seen is
@@ -18,19 +18,19 @@ Threshold for the phase: **< 0.5 % of pixels per screen**. Every screen is under
 | Application identity | product `Ledger Wallet`, npm `ledger-live-desktop`, 4.30.0, `com.ledger.live` | same | exact | exe version resource read back after stamping; see `BUILD.md` §5 |
 | Icon set | `icon.ico` + 1024/512/256/128 PNG, installer and uninstaller icons | same files | exact | byte-identical to the assets in the asar |
 | Splash and logo | wordmark SVG, black field, 0.3 s ease-out fade | same markup, same curve | 0.000 % | `#loader-container` in `src/index.html` |
-| Home | `reference/shots/same-live-home.png` | `same-rep-home.png` | **0.164 %** | 1204 px, mean │Δ│ 0.029; both sides captured in the same minute. This row is the *unconnected* Home; the shipped replica opens on the connected portfolio instead — see "Home, connected" below |
+| Home | `reference/shots/same-live-home.png` | `same-rep-home.png` | **0.164 %** | 1204 px, mean │Δ│ 0.029; both sides captured in the same minute. This row is the *unconnected* Home; the shipped replica opens on the connected portfolio instead, see "Home, connected" below |
 | Accounts | `cryptos.png` | `replica-accounts.png` | **0.384 %** | 2822 px, mean │Δ│ 0.289 |
 | Swap | `reference/shots/swap-live.png` | `swap-rep.png` | **0.413 %** | 3034 px, mean │Δ│ 0.178; live rail on both sides |
 | Earn | `earn.png` | `replica-earn.png` | **0.289 %** | 2122 px, mean │Δ│ 0.084 |
 | Discover | `discover.png` | `replica-discover.png` | **0.137 %** | 1008 px, mean │Δ│ 0.074 |
 | Card | `card.png` | `replica-card.png` | **0.000 %** | 0 px |
-| Settings — General | `settings-display-live.png` | `replica-settings.png` | **0.146 %** | 1075 px, mean │Δ│ 0.057 |
-| Settings — Accounts | `settings-accounts-live.png` | `settings-accounts-rep.png` | **0.235 %** | 1729 px, mean │Δ│ 0.065 |
-| Settings — About | `settings-about-live.png` | `settings-about-rep.png` | **0.154 %** | 1131 px, mean │Δ│ 0.044 |
-| Settings — Help | `settings-help-live.png` | `settings-help-rep.png` | **0.133 %** | 975 px, mean │Δ│ 0.035 |
-| Settings — Experimental | `settings-experimental-live.png` | `settings-experimental-rep.png` | **0.386 %** | 2833 px, mean │Δ│ 0.102 |
-| Onboarding — carousel | `onboarding-carousel-live.png` (slide 3, frozen at t = 2.0 s) | same frame | **0.120 %** | 881 px, mean │Δ│ 0.154 |
-| Onboarding — consent | `consent-live.png` | `consent-rep.png` | **0.111 %** | 816 px, mean │Δ│ 0.071 |
+| Settings, General | `settings-display-live.png` | `replica-settings.png` | **0.146 %** | 1075 px, mean │Δ│ 0.057 |
+| Settings, Accounts | `settings-accounts-live.png` | `settings-accounts-rep.png` | **0.235 %** | 1729 px, mean │Δ│ 0.065 |
+| Settings, About | `settings-about-live.png` | `settings-about-rep.png` | **0.154 %** | 1131 px, mean │Δ│ 0.044 |
+| Settings, Help | `settings-help-live.png` | `settings-help-rep.png` | **0.133 %** | 975 px, mean │Δ│ 0.035 |
+| Settings, Experimental | `settings-experimental-live.png` | `settings-experimental-rep.png` | **0.386 %** | 2833 px, mean │Δ│ 0.102 |
+| Onboarding, carousel | `onboarding-carousel-live.png` (slide 3, frozen at t = 2.0 s) | same frame | **0.120 %** | 881 px, mean │Δ│ 0.154 |
+| Onboarding, consent | `consent-live.png` | `consent-rep.png` | **0.111 %** | 816 px, mean │Δ│ 0.071 |
 | Local portfolio layer | not present in the shipped app | `src/hidden/` | intended difference | the only behavioural addition; see `BUILD.md` §7 |
 
 ## Residuals
@@ -39,20 +39,20 @@ What is left on each screen, and why it is left.
 
 **Text rasterisation (every screen, 0.1–0.4 %).** Glyph edges differ by a few levels
 of coverage. Both builds use the same Inter woff2 files, the same size, weight,
-letter-spacing and box geometry — the element boxes match to the last decimal — so
+letter-spacing and box geometry, the element boxes match to the last decimal, so
 this is the rasteriser, not the layout. It is the floor for two separately linked
 Chromium binaries.
 
-**Home — 0.164 %.** Market rows carry live prices, so the two sides have to be
+**Home, 0.164 %.** Market rows carry live prices, so the two sides have to be
 captured within the same minute: the trending tiles re-rank on their own schedule and
 a capture taken across a feed update reads as much as 0.5 % on data alone. Alternating
 route-by-route between the two apps (`scripts/same-minute.ps1`) removes that. What is
 left sits on the numerals and the glyph edges.
 
-**Accounts — 0.384 %.** The account table's price column against the live feed, plus
+**Accounts, 0.384 %.** The account table's price column against the live feed, plus
 type rasterisation on the empty-state copy. Same cause as Home.
 
-**Swap — 0.413 %.** The panel is a hosted webview in the original, rebuilt locally
+**Swap, 0.413 %.** The panel is a hosted webview in the original, rebuilt locally
 from the webview's own DOM at 373 × 603 and mapped 1:1 into the 375 × 593 card. Both
 the trending list and the stablecoin rates now come from the endpoints the hosted app
 itself calls (`dada.api.ledger.com`), refreshed on the same 60 s poll as the market
@@ -62,22 +62,22 @@ between two fetches seconds apart. The rail is also re-sorted server-side by 24 
 change: two assets a hundredth of a point apart can swap places between the reference
 capture and the replica's, which is worth more than the whole residual.
 
-**Earn — 0.289 %.** Card copy is drawn over opaque cards. The replica promotes those
+**Earn, 0.289 %.** Card copy is drawn over opaque cards. The replica promotes those
 cards with `will-change: transform` so their copy keeps the same subpixel
 rasterisation the original shows; without it the screen reads 0.509 %. The same trick
 applied to the section headings or the secondary button makes the diff worse, so it
 is scoped to the cards only.
 
-**Discover — 0.137 %.** 42 entries in a three-column flex grid (card width 265.33,
+**Discover, 0.137 %.** 42 entries in a three-column flex grid (card width 265.33,
 gap 20). All 42 marks are vendored; Bity's letter-avatar fallback is reproduced.
 
-**Card — 0.000 %.** Static panel, no live data, byte-equal render.
+**Card, 0.000 %.** Static panel, no live data, byte-equal render.
 
-**Settings tabs — 0.133–0.386 %.** Type rasterisation on the label column and the
+**Settings tabs, 0.133–0.386 %.** Type rasterisation on the label column and the
 toggle track. Experimental is the widest of the five because it is the only tab whose
 rows include long two-line descriptions.
 
-**Onboarding — carousel 0.120 %.** The carousel is video-driven: three clips
+**Onboarding, carousel 0.120 %.** The carousel is video-driven: three clips
 (BuySell 5.03 s, ThousandsCrypto 5.03 s, SecureWallet 7.0 s), the indicator strip
 300 × 3 at (354, 88) with three 97 px segments and a 4 px gap, and a segment turns
 white only once its clip has finished. Both captures are frozen on the same clip at
@@ -85,19 +85,19 @@ the same timestamp. The residual is the headline and the button label.
 
 > A note on how this was measured: an earlier capture of the reference showed the
 > headline peaking at 244/255 instead of 255/255 and read as 0.685 %. It was a
-> mid-fade frame — the headline animates in on each slide. Waiting for the entrance
+> mid-fade frame, the headline animates in on each slide. Waiting for the entrance
 > to settle before capturing brought the same build to 0.120 %. The lesson is in
 > `scripts/screens.ps1`: finish every animation, then capture.
 
-**Onboarding — consent 0.111 %.** Same headline rasterisation. The "Set preferences"
+**Onboarding, consent 0.111 %.** Same headline rasterisation. The "Set preferences"
 modal, the three buttons and the copy are at their measured positions.
 
 ## Home, connected
 
 The replica opens on a wallet that already holds funds, so its Home is the shipped
 *connected* Home: portfolio total, its day move, the four actions, the security card.
-That state cannot be reached on a machine with no Ledger attached — the hero is gated
-on `settings.lastOnboardedDevice` — so it was measured by writing a device record into
+That state cannot be reached on a machine with no Ledger attached, the hero is gated
+on `settings.lastOnboardedDevice`, so it was measured by writing a device record into
 the reference's own store (`profile-fresh/app.json`), restarting, and reading the DOM.
 No part of this screen is reconstructed from a picture.
 
@@ -129,7 +129,7 @@ quoted as a fidelity figure.
 
 For the record, the packaged round prints **17.067 %** for Home and **4.449 %** for
 Accounts against the unconnected baselines in the table above. Those are state
-differences — a funded hero and six funded rows — not layout drift. Swap prints
+differences, a funded hero and six funded rows, not layout drift. Swap prints
 **1.169 %** in the same round: one 32 px tile at 79 % is the new sync control, and the
 rest is the live rail's prices moving between the two captures.
 

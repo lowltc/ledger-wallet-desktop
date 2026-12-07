@@ -175,7 +175,7 @@ Properties that matter:
 - **History backfill.** Setting a balance generates incoming transfers that sum
   exactly to it, spread across the last 90 days, never in the future.
 - **Move funds.** Reuses the send-flow presentation, moves value between two local
-  accounts, and never signs, broadcasts or contacts a chain — there is no network
+  accounts, and never signs, broadcasts or contacts a chain, there is no network
   call anywhere in the module.
 - **Restore.** The first edit stores a snapshot; restore puts every account back and
   leaves the snapshot in place.
@@ -375,7 +375,7 @@ a Visual Studio C++ toolchain, which this build does not otherwise need.
 
 `signAndEditExecutable` is **false**: electron-builder's signing toolchain cannot
 unpack in a non-elevated session, so the executable's resources are written by
-`scripts/after-pack.js` using `rcedit` — taken from the electron-builder signing cache
+`scripts/after-pack.js` using `rcedit`, taken from the electron-builder signing cache
 when it exists, otherwise from the copy that ships with `electron-winstaller`. The
 hook runs after the app directory is written and before the NSIS target reads it, so
 the installer carries the stamped binary. It sets:
@@ -397,7 +397,7 @@ stamping. Note the asymmetry the shipped binary has: `FileVersion` is `4.30.0` w
 
 Verified after packaging, not just after the hook: the installer's payload
 (`$PLUGINSDIR\app-64.7z` → `Ledger Wallet.exe`) was unpacked and its version resource
-read back — it carries the same stamp, so the hook ran before the NSIS target read
+read back, it carries the same stamp, so the hook ran before the NSIS target read
 the app directory. The icon resources are byte-identical to the ones extracted from
 the shipped executable (`icon.ico` 10,991 B, `uninstaller.ico` 22,924 B), and the
 `build/icons` PNG set supplies the 1024/512/256/128 sizes.
