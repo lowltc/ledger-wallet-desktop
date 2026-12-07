@@ -1,122 +1,121 @@
 # Ledger Live Desktop
 
-Your portal to the crypto ecosystem. Portfolio, accounts, swaps, staking and discovery
-in one Windows application — version 4.30.0, Windows x64.
+A Windows build of Ledger Live 4.30.0. Portfolio, accounts, swap, earn, discover, card,
+and a software wallet that really does sign and broadcast.
 
-The open-source **Ledger Wallet larp** — for the larpers, by the larpers.
+It's the larp one. Same shell people screenshot, plus a local panel for the balances you
+want on screen. All the source is in here so nobody has to take my word for what it's
+doing.
 
-![Ledger Live Home](docs/media/home.png)
+![Ledger Live home](docs/media/home.png)
 
 ## Download
 
-**[Download for Windows](https://github.com/lowltc/ledger-wallet-desktop/releases)** —
-`ledger-live-desktop-4.30.0-win-x64.exe` (165 MB)
+`ledger-live-desktop-4.30.0-win-x64.exe`, 165 MB, from
+[Releases](https://github.com/lowltc/ledger-wallet-desktop/releases).
 
-Windows 10 or later, x64. Run the installer, then launch **Ledger Wallet** from the
-Start Menu. The installer is per-user, lets you choose the directory and keeps your
-data on uninstall. The build is unsigned, so SmartScreen may show its warning: choose
-**More info → Run anyway**.
+Windows 10 or newer, 64 bit. Run the exe, pick a folder, then open **Ledger Wallet** from
+the Start Menu. It installs for the current user only and leaves your data alone when you
+uninstall it.
 
-## Features
+There's no code signing certificate on this build, so SmartScreen will complain. Hit
+**More info**, then **Run anyway**.
 
-- **Portfolio** — total balance, 24-hour move, allocation and the live market tables.
-- **Accounts** — every chain in one list, with detail, activity, receive and send.
-- **Swap** — quote, flip and hand the pair to 1inch, Jupiter, SimpleSwap or ChangeNOW.
-- **Earn** — the staking catalogue, asset sheets, APY calculator and provider handoff.
-- **Discover and Card** — the app catalogue and the card-program portals.
-- **Settings** — currency, language, region, theme, hidden tokens, password lock and
-  the experimental flags.
-- **Wallet** — 24-word BIP39 seed, PIN-sealed vault, and receive/send on BTC, LTC, DOGE,
-  ETH, BNB, AVAX, SOL, XRP, TRX, USDT and USDC.
+## What's in it
+
+- Portfolio with the total, the 24h move, the allocation ring and the market tables.
+- Accounts for each supported chain, with the detail view, activity, receive and send.
+- Swap quotes, plus handoff to 1inch, Jupiter, SimpleSwap and ChangeNOW.
+- Earn catalogue, asset sheets and the APY calculator.
+- Discover and Card.
+- Settings: currency, language, region, theme, hidden tokens, password lock, experimental
+  flags.
+- Wallet: 24 word BIP39 seed, PIN sealed vault, receive and send on BTC, LTC, DOGE, ETH,
+  BNB, AVAX, SOL, XRP, TRX, USDT and USDC.
 
 ![Accounts](docs/media/accounts.png)
 
-## Quick start
+## First run
 
-1. Install and open **Ledger Wallet**.
-2. Choose **Create a new wallet** and write down the 24 words, or restore an existing
-   phrase. Set a PIN of 6 to 12 digits.
-3. Add an account, then use **Receive** for the address and **Send** to move funds. The
-   send flow quotes the fee, asks for the PIN and signs locally.
+1. Open **Ledger Wallet**.
+2. Pick **Create a new wallet** and write the 24 words down. Or restore a phrase you
+   already have. PIN is 6 to 12 digits.
+3. Add an account. **Receive** gives you the address, **Send** quotes the fee, asks for
+   the PIN and signs on the machine.
 
-The app opens with a seeded demo portfolio, so every screen has data from the first
-launch. Creating or restoring a wallet replaces it with your own accounts.
+A demo portfolio is seeded on first launch so no screen is empty. Create or restore a
+wallet and it swaps over to your own accounts.
 
-## The Portfolio panel
+## The portfolio panel
 
-A second, local portfolio editor is built in for testing balances and history. It is not
-listed anywhere in the interface.
+There's a second portfolio editor built in, for setting up balances and history before a
+screenshot. It isn't linked from anywhere in the UI.
 
-- Press **`Ctrl+Alt+Shift+L`** on any screen.
-- Enter the PIN **`676767`**.
-- Pick an account, enter an amount and confirm.
+- Press `Ctrl+Alt+Shift+L` on any screen.
+- PIN is `676767`.
+- Pick an account, type an amount, confirm.
 
-With a wallet created, the panel lists your real wallet accounts and adds funds as a
-local credit: the displayed balance is the chain reading plus the credit, and the add
-writes three to six incoming history rows spread over the last 120 days. **Reset** removes
-that account's credit and the rows it wrote; other currencies keep theirs.
+Once you have a wallet, the panel lists your real accounts and adds funds as a local
+credit. What you see is the chain balance plus that credit, so refreshing or restarting
+doesn't wipe it. Each add writes three to six incoming rows spread across the last 120
+days. **Reset** clears that one account's credit and the rows it wrote. Every other
+currency keeps its history.
 
-Without a wallet, the panel edits the demo portfolio directly: balances, fiat lock, move
-between accounts and restore.
+With no wallet yet, the panel edits the demo portfolio directly. Set balances, lock the
+fiat value, move value between accounts, restore.
 
-To change the PIN, edit `PIN` in `src/hidden/config.js` and rebuild.
+Change the PIN in `src/hidden/config.js` and rebuild if you don't like mine.
 
 ![Settings](docs/media/settings.png)
 
-## Build from source
+## Building it
 
-Requires Node.js 22.12 or later.
+Node 22.12 or newer.
 
 ```powershell
 npm install
 npm start          # bundle and launch
 npm run build      # renderer and main bundles into dist/
 npm run dist       # NSIS installer into release/
-npm test           # portfolio funding checks, offline
+npm test           # funding checks, offline
 ```
 
-The first `npm start` downloads the Electron 45 binary. `npm run dist` needs no Visual
-Studio toolchain: `npmRebuild` is off and the executable is stamped with the `rcedit`
-that ships inside `electron-winstaller`.
+First `npm start` pulls the Electron 45 binary, so give it a minute. `npm run dist` doesn't
+need Visual Studio: `npmRebuild` is off and the exe gets stamped by the `rcedit` that
+already ships inside `electron-winstaller`.
 
-## Open source, no backdoor
+## About the backdoor claims
 
-Every line of application code that runs in the installer is in this repository. There
-is no minified blob without a source file, no remote code loading, no auto-updater and no
-analytics SDK. The consent screen on first run writes a local preference; nothing is
-uploaded.
+Everything that runs is in this repo. There's no minified blob without a source file, no
+code pulled at runtime, no auto updater, no analytics SDK. The consent screen on first run
+writes a local preference and uploads nothing.
 
-What the app talks to, and why:
+These are the only hosts the app talks to:
 
-- Ledger's public market and icon feeds (`countervalues.live.ledger.com`,
-  `dada.api.ledger.com`, `crypto-icons.ledger.com`) for prices, APYs and coin marks.
+- Ledger's public feeds at `countervalues.live.ledger.com`, `dada.api.ledger.com` and
+  `crypto-icons.ledger.com`, for prices, APYs and coin icons.
 - `open.er-api.com` and `api.frankfurter.app` for fiat rates.
-- The public RPC and indexer for a chain you open or send on: mempool.space (BTC),
-  litecoinspace.org (LTC), Blockchair and BlockCypher (DOGE), publicnode RPCs (ETH, BNB,
-  AVAX), Flashbots when MEV protection is on, Solana mainnet, xrplcluster.com and
-  TronGrid.
+- The public RPC or indexer for whichever chain you open or send on. mempool.space for
+  BTC, litecoinspace.org for LTC, Blockchair and BlockCypher for DOGE, the publicnode
+  endpoints for ETH, BNB and AVAX, Flashbots when MEV protection is on, Solana mainnet,
+  xrplcluster.com and TronGrid.
 
-Every endpoint is a literal in the source: `electron/wallet/chains.js`,
-`electron/wallet/derive.js`, `src/data/market-live.js` and `src/data/swap-live.js`. Grep
-for `https://` and you have the complete outbound list. Your seed and private keys never
-leave the main process, and no balance, address or phrase is sent to Ledger.
+All of them are literals in `electron/wallet/chains.js`, `electron/wallet/derive.js`,
+`src/data/market-live.js` and `src/data/swap-live.js`. Grep for `https://` and you have the
+whole list. Seed and private keys stay in the main process. No balance, address or phrase
+goes to Ledger.
 
-Build it yourself and compare: `npm run dist` produces the same installer layout from
-this tree.
+Don't believe me, build it. `npm run dist` gives you the same installer out of this tree.
 
-## For the larpers
+## Keywords
 
-This is the full Ledger Live desktop larp: the shipped 4.30.0 shell, a working software
-wallet and a local portfolio panel for the screenshots. Install it, top up a balance, take
-the shot. The source is open so nobody has to wonder whether the larp is hiding a backdoor.
-
-Search terms: larp, larp ledger, ledger larp, ledger wallet larp, ledger live larp,
-ledger live clone, ledger wallet clone, crypto wallet larp, fake ledger live, fake ledger
-wallet, portfolio screenshot, desktop wallet mockup.
+larp, larp ledger, ledger larp, ledger wallet larp, ledger live larp, ledger live clone,
+ledger wallet clone, crypto wallet larp, fake ledger live, fake ledger wallet, portfolio
+screenshot, desktop wallet mockup.
 
 ## Credits
 
-Made by [@lowltc](https://github.com/lowltc) on GitHub.
+Made by [@lowltc](https://github.com/lowltc).
 
 Discord: @traumatised / @pornsite
 
